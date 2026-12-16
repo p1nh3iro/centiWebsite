@@ -22,11 +22,12 @@
 
 <h2>What data we process</h2>
 <ul>
-<li><strong>Account:</strong> your email and account identifiers, to sign you in.</li>
-<li><strong>Phone:</strong> the push notification identifier (Firebase Cloud Messaging), the app version, time zone and language, to send you alerts and spread the price checks.</li>
+<li><strong>Account:</strong> your email and account identifiers, to sign you in. Your password is stored only as a hash, never in readable form.</li>
+<li><strong>Phone:</strong> the push notification identifier (Firebase Cloud Messaging), the platform and the app version, to send you alerts and spread the price checks.</li>
 <li><strong>What you track:</strong> the products you save, your alert preferences and your notification history.</li>
-<li><strong>Price reports:</strong> when your phone checks a product, it sends the product, the price it found, which phone checked and the version of the rules used.</li>
+<li><strong>Price reports:</strong> when your phone checks a product, it sends the product, the price it found, your account, which phone checked and the version of the rules used.</li>
 <li><strong>App verification:</strong> Firebase App Check (Play Integrity) tokens, to confirm that the request comes from the genuine app.</li>
+<li><strong>Connection data:</strong> our providers (Supabase, Google) record IP addresses and technical request data in security and operations logs, for the period each of them sets.</li>
 </ul>
 <p>Price data is product data. We do not collect your location, contacts, photos or payment details.</p>
 
@@ -35,6 +36,9 @@
 
 <h2>What we use the data for</h2>
 <p>To track prices, send notifications when a price drops and protect the service from abuse. We do not sell data or use it for advertising.</p>
+
+<h2>Legal basis</h2>
+<p>We process account, product and notification data to provide the service you asked for (GDPR Art. 6(1)(b)). We process price reports, app verification and technical logs under our legitimate interest in keeping the service secure and free of abuse (Art. 6(1)(f)).</p>
 
 <h2>How long we keep it</h2>
 <ul>
@@ -49,12 +53,13 @@
 <li><strong>Supabase</strong> (database and sign-in), in the EU region (Frankfurt, eu-central-1).</li>
 <li><strong>Google Firebase</strong> (push notifications and App Check).</li>
 </ul>
+<p>These providers belong to groups based in the US, so data may be transferred outside the EU; such transfers rely on the EU-US Data Privacy Framework or standard contractual clauses.</p>
 
 <h2>Your rights</h2>
 <p>You can ask for access, correction or deletion of your data, object to processing and ask for portability by writing to <a href="mailto:pinusoftware@gmail.com">pinusoftware@gmail.com</a>. You can delete your account in the app or by following <a href="/en/delete-account/">Delete account</a>. You can also complain to the Portuguese data protection authority (CNPD): <a href="https://www.cnpd.pt">www.cnpd.pt</a>.</p>
 
 <h2>This website</h2>
-<p>This website uses no cookies, visitor analytics, scripts or third-party content.</p>
+<p>This website uses no cookies, visitor analytics, scripts or third-party content. The host (Cloudflare) may record visitors' IP addresses in its technical logs.</p>
 
 <h2>Changes</h2>
 <p>When the app starts processing other data, we update this policy and the date above before that feature is released.</p>
