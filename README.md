@@ -18,4 +18,5 @@ Hosting: Cloudflare Pages, free plan, project `centibypinus`, **https://centibyp
 When the app changes what data it handles, update both policies, their "last updated" date and `docs/data-safety.md` in the Centi repository in the same change.
 
 Checks: `python3 tools/check.py` (files exist, no external requests, links resolve, languages, redirects, headers).
+Tests for the checker: `python3 -m unittest tools/test_check.py` (markup rules on small HTML strings).
 Preview locally: `python3 -m http.server 8000` in `public/`, then http://localhost:8000 (`_redirects` and `_headers` only apply on Cloudflare).
