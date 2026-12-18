@@ -26,6 +26,7 @@
 <li><strong>Phone:</strong> the push notification identifier (Firebase Cloud Messaging), the platform and the app version, to send you alerts and spread the price checks.</li>
 <li><strong>What you track:</strong> the products you save, your alert preferences and your notification history.</li>
 <li><strong>Price reports:</strong> when your phone checks a product, it sends the product, the price it found, your account, which phone checked and the version of the rules used.</li>
+<li><strong>Crash reports:</strong> when the app crashes or hits an unexpected error, it sends a report to Firebase Crashlytics (Google) with the error details, the device model, the Android version, the app version, the time, a random Firebase installation identifier and your account identifier, so we can find and fix the problem. This cannot be switched off; to object, write to us (see Your rights).</li>
 <li><strong>App verification:</strong> Firebase App Check (Play Integrity) tokens, to confirm that the request comes from the genuine app.</li>
 <li><strong>Connection data:</strong> our providers (Supabase, Google) record IP addresses and technical request data in security and operations logs, for the period each of them sets.</li>
 </ul>
@@ -38,11 +39,12 @@
 <p>To track prices, send notifications when a price drops and protect the service from abuse. We do not sell data or use it for advertising.</p>
 
 <h2>Legal basis</h2>
-<p>We process account, product and notification data to provide the service you asked for (GDPR Art. 6(1)(b)). We process price reports, app verification and technical logs under our legitimate interest in keeping the service secure and free of abuse (Art. 6(1)(f)).</p>
+<p>We process account, product and notification data to provide the service you asked for (GDPR Art. 6(1)(b)). We process price reports, app verification, crash reports and technical logs under our legitimate interest in keeping the service secure, working and free of abuse (Art. 6(1)(f)).</p>
 
 <h2>How long we keep it</h2>
 <ul>
 <li>Price reports and notifications: 90 days.</li>
+<li>Crash reports: 90 days (kept by Firebase Crashlytics). Deleting your account does not remove reports already sent; they expire within 90 days.</li>
 <li>Account data, tracked products and phones: until you delete the account.</li>
 <li>Products nobody tracks: removed after 30 days.</li>
 <li>When you delete your account, the profile, tracked products, phones and notifications are deleted at once. Price reports stay without any link to you and are deleted at the 90-day limit.</li>
@@ -51,7 +53,7 @@
 <h2>Who processes data for us</h2>
 <ul>
 <li><strong>Supabase</strong> (database and sign-in), in the EU region (Frankfurt, eu-central-1).</li>
-<li><strong>Google Firebase</strong> (push notifications and App Check).</li>
+<li><strong>Google Firebase</strong> (push notifications, App Check and crash reports).</li>
 </ul>
 <p>These providers belong to groups based in the US, so data may be transferred outside the EU; such transfers rely on the EU-US Data Privacy Framework or standard contractual clauses.</p>
 
