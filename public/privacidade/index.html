@@ -26,6 +26,7 @@
 <li><strong>Telemóvel:</strong> o identificador de notificações push (Firebase Cloud Messaging), a plataforma e a versão da aplicação, para lhe enviar avisos e distribuir as verificações de preços.</li>
 <li><strong>O que acompanha:</strong> os produtos que guarda, as suas preferências de aviso e o histórico das suas notificações.</li>
 <li><strong>Relatórios de preço:</strong> quando o seu telemóvel verifica um produto, envia o produto, o preço encontrado, a sua conta, o telemóvel que verificou e a versão das regras usadas.</li>
+<li><strong>Relatórios de falhas:</strong> quando a aplicação falha ou tem um erro inesperado, envia um relatório para o Firebase Crashlytics (Google) com os detalhes do erro, o modelo do telemóvel, a versão do Android, a versão da aplicação, a hora, um identificador aleatório de instalação do Firebase e o identificador da sua conta, para podermos encontrar e corrigir o problema. Não é possível desativar este envio; para se opor, escreva-nos (ver Os seus direitos).</li>
 <li><strong>Verificação da aplicação:</strong> tokens do Firebase App Check (Play Integrity), para confirmar que o pedido vem da aplicação original.</li>
 <li><strong>Dados de ligação:</strong> os nossos prestadores (Supabase, Google) registam endereços IP e dados técnicos dos pedidos em registos de segurança e funcionamento, durante o prazo definido por cada um.</li>
 </ul>
@@ -38,11 +39,12 @@
 <p>Para acompanhar preços, enviar notificações quando o preço desce e proteger o serviço contra abusos. Não vendemos dados nem os usamos para publicidade.</p>
 
 <h2>Fundamento jurídico</h2>
-<p>Tratamos os dados da conta, dos produtos e das notificações para executar o serviço que pediu (RGPD, art. 6.º, n.º 1, al. b). Tratamos os relatórios de preço, a verificação da aplicação e os registos técnicos por interesse legítimo em manter o serviço seguro e livre de abusos (art. 6.º, n.º 1, al. f).</p>
+<p>Tratamos os dados da conta, dos produtos e das notificações para executar o serviço que pediu (RGPD, art. 6.º, n.º 1, al. b). Tratamos os relatórios de preço, a verificação da aplicação, os relatórios de falhas e os registos técnicos por interesse legítimo em manter o serviço seguro, a funcionar e livre de abusos (art. 6.º, n.º 1, al. f).</p>
 
 <h2>Durante quanto tempo guardamos</h2>
 <ul>
 <li>Relatórios de preço e notificações: 90 dias.</li>
+<li>Relatórios de falhas: 90 dias (mantidos pelo Firebase Crashlytics). Eliminar a conta não remove os relatórios já enviados; expiram no prazo de 90 dias.</li>
 <li>Dados da conta, produtos acompanhados e telemóveis: até eliminar a conta.</li>
 <li>Produtos que ninguém acompanha: removidos ao fim de 30 dias.</li>
 <li>Ao eliminar a conta, o perfil, os produtos acompanhados, os telemóveis e as notificações são apagados de imediato. Os relatórios de preço ficam sem qualquer ligação a si e são apagados no limite de 90 dias.</li>
@@ -51,7 +53,7 @@
 <h2>Quem trata os dados por nós</h2>
 <ul>
 <li><strong>Supabase</strong> (base de dados e autenticação), na região da UE (Frankfurt, eu-central-1).</li>
-<li><strong>Google Firebase</strong> (notificações push e App Check).</li>
+<li><strong>Google Firebase</strong> (notificações push, App Check e relatórios de falhas).</li>
 </ul>
 <p>Estes prestadores pertencem a grupos com sede nos EUA, pelo que pode haver transferências de dados para fora da UE; baseiam-se no Quadro de Privacidade de Dados UE-EUA ou em cláusulas contratuais-tipo.</p>
 
