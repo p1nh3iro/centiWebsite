@@ -26,7 +26,8 @@
 <li><strong>Preferences:</strong> your alert settings, including quiet hours, and your phone's language and time zone, so notifications arrive in your language and at sensible hours.</li>
 <li><strong>Phone:</strong> the push notification identifier (Firebase Cloud Messaging), the platform and the app version, to send you alerts and spread the price checks.</li>
 <li><strong>What you track:</strong> the products you save, the lists you organise them in (including their names), your target prices and your notification history.</li>
-<li><strong>Shared lists:</strong> if you share a list or join one, its members see the list's name, the name you chose for yourself (optional), the products you added and, depending on the kind of list, what you marked to buy. They never see what else you track, your target prices or your email. Anyone who receives the invite can join until it expires (up to 7 days) or is stopped.</li>
+<li><strong>Shared lists:</strong> if you share a list or join one, its members see the list's name, the name you chose for yourself (optional), the products you added and, depending on the kind of list, what you marked to buy. They never see what else you track, your target prices or your email. Anyone who receives the invite can join until it expires (up to 7 days) or is stopped. The other members' app also receives an internal identifier of your account and the date you joined.</li>
+<li><strong>Reports and messages:</strong> if you write to us, for example to report a list, we receive your email address, the message and the list's identifier in a Gmail (Google) mailbox.</li>
 <li><strong>Shop requests:</strong> when you try to track a product from a shop we do not support yet, we keep the link and the shop's address with your account, to show you the request and tell you when the shop is supported.</li>
 <li><strong>Price reports:</strong> when your phone checks a product, it sends the product, the price it found, your account, which phone checked and the version of the rules used.</li>
 <li><strong>Crash reports:</strong> when the app crashes or hits an unexpected error, it sends a report to Firebase Crashlytics (Google) with the error details, the device model, the Android version, the app version, the time, a random Firebase installation identifier and your account identifier, so we can find and fix the problem. This cannot be switched off; to object, write to us (see Your rights).</li>
@@ -39,18 +40,19 @@
 <p>Your phone downloads the product page from the shop over your own internet connection and extracts the price. Product images are also loaded from the shop. The shop therefore sees your IP address, as when you visit its website. Our servers never visit shop pages. The result is sent to Centi, which keeps one shared price history per product.</p>
 
 <h2>What we use the data for</h2>
-<p>To track prices, send notifications when a price drops and protect the service from abuse. We do not sell data or use it for advertising.</p>
+<p>To track prices, send notifications when a price drops, share lists with the people you choose, handle reports and protect the service from abuse. We do not sell data or use it for advertising.</p>
 
 <h2>Legal basis</h2>
-<p>We process account, preference, product, list, shop request and notification data to provide the service you asked for (GDPR Art. 6(1)(b)). We process price reports, app verification, crash reports and technical logs under our legitimate interest in keeping the service secure, working and free of abuse (Art. 6(1)(f)).</p>
+<p>We process account, preference, product, list, shop request and notification data to provide the service you asked for (GDPR Art. 6(1)(b)). We process price reports, app verification, crash reports and technical logs under our legitimate interest in keeping the service secure, working and free of abuse (Art. 6(1)(f)). We process reports under our legitimate interest in keeping lists safe and to comply with legal obligations (Art. 6(1)(f) and (c)).</p>
 
 <h2>How long we keep it</h2>
 <ul>
 <li>Price reports and notifications: 90 days.</li>
 <li>Crash reports: 90 days (kept by Firebase Crashlytics). Deleting your account does not remove reports already sent; they expire within 90 days.</li>
-<li>Account data, preferences, tracked products, lists, shop requests and phones: until you delete the account.</li>
+<li>Account data, preferences, tracked products, lists, shop requests and phones: until you delete them or your account. Invite codes stop working after 7 days but are kept until the list is deleted.</li>
+<li>Reports and messages: for as long as needed to handle the case and answer complaints about it.</li>
 <li>Products nobody tracks: removed after 30 days.</li>
-<li>When you delete your account, the profile, tracked products, lists, shop requests, phones and notifications are deleted at once. A list you shared passes to its longest-standing member, without your name; the products you added to other people's lists stay there without your name. The address of a requested shop and one example link may be kept, without any link to you. Price reports stay without any link to you and are deleted at the 90-day limit.</li>
+<li>When you delete your account, the profile, tracked products, lists nobody else uses, buying marks, shop requests, phones and notifications are deleted at once. A list you shared passes to its longest-standing member and keeps the name you gave it, but is no longer linked to you; the products you added to shared lists stay there without your name. The address of a requested shop and one example link may be kept, without any link to you. Price reports stay without any link to you and are deleted at the 90-day limit.</li>
 </ul>
 
 <h2>Who processes data for us</h2>
@@ -61,7 +63,7 @@
 <p>These providers belong to groups based in the US, so data may be transferred outside the EU; such transfers rely on the EU-US Data Privacy Framework or standard contractual clauses.</p>
 
 <h2>Your rights</h2>
-<p>You can ask for access, correction or deletion of your data, object to processing and ask for portability by writing to <a href="mailto:pinusoftware@gmail.com">pinusoftware@gmail.com</a>. You can delete your account in the app or by following <a href="/en/delete-account/">Delete account</a>. You can also complain to the Portuguese data protection authority (CNPD): <a href="https://www.cnpd.pt">www.cnpd.pt</a>.</p>
+<p>You can ask for access, correction or deletion of your data, ask us to restrict processing, object to it and ask for portability by writing to <a href="mailto:pinusoftware@gmail.com">pinusoftware@gmail.com</a>. You can delete your account in the app or by following <a href="/en/delete-account/">Delete account</a>. You can also complain to the Portuguese data protection authority (CNPD): <a href="https://www.cnpd.pt">www.cnpd.pt</a>.</p>
 
 <h2>This website</h2>
 <p>This website uses no cookies, visitor analytics, scripts or third-party content. The host (Cloudflare) may record visitors' IP addresses in its technical logs.</p>
@@ -69,6 +71,6 @@
 <h2>Changes</h2>
 <p>When the app starts processing other data, we update this policy and the date above before that feature is released.</p>
 </main>
-<footer><div class="wrap"><a href="/en/privacy/">Privacy policy</a> · <a href="/en/delete-account/">Delete account</a> · pinusoftware@gmail.com</div></footer>
+<footer><div class="wrap"><a href="/en/terms/">Shared list terms</a> · <a href="/en/privacy/">Privacy policy</a> · <a href="/en/delete-account/">Delete account</a> · pinusoftware@gmail.com</div></footer>
 </body>
 </html>
