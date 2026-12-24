@@ -10,6 +10,7 @@ Plain static HTML and one stylesheet: no build step, no framework, no cookies, n
 | `/en/privacy/` | Privacy policy, English translation |
 | `/eliminar-conta/`, `/en/delete-account/` | Account deletion |
 | `/termos/`, `/en/terms/` | Shared list terms |
+| `/join/` | Shared list invite page; `/.well-known/assetlinks.json` lets the app open it |
 | `/privacy`, `/delete-account` | Redirect to the English pages (`_redirects`) |
 
 Everything served lives in **`public/`**; the rest of the repository is not published.
