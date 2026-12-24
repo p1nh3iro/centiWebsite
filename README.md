@@ -9,7 +9,7 @@ Plain static HTML and one stylesheet: no build step, no framework, no cookies, n
 | `/privacidade/` | Privacy policy, Portuguese (the reference version) |
 | `/en/privacy/` | Privacy policy, English translation |
 | `/eliminar-conta/`, `/en/delete-account/` | Account deletion |
-| `/termos/`, `/en/terms/` | Shared list terms |
+| `/termos/`, `/en/terms/` | Terms of use (prices, shops, shared lists) |
 | `/join/` | Shared list invite page; `/.well-known/assetlinks.json` lets the app open it |
 | `/privacy`, `/delete-account` | Redirect to the English pages (`_redirects`) |
 
