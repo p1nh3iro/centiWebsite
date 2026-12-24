@@ -10,6 +10,7 @@ PAGES = [
     "index.html", "en/index.html",
     "privacidade/index.html", "en/privacy/index.html",
     "eliminar-conta/index.html", "en/delete-account/index.html",
+    "termos/index.html", "en/terms/index.html",
 ]
 REQUIRED = PAGES + ["404.html", "style.css", "favicon.svg", "_headers", "_redirects"]
 ALLOWED_EXTERNAL_LINKS = {"https://www.cnpd.pt"}  # clickable only; nothing is loaded from outside
