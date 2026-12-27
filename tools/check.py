@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Rules for the Centi site. Run from the repository root: python3 tools/check.py"""
+import json
 import re
 import sys
 from html.parser import HTMLParser
@@ -11,9 +12,13 @@ PAGES = [
     "privacidade/index.html", "en/privacy/index.html",
     "eliminar-conta/index.html", "en/delete-account/index.html",
     "termos/index.html", "en/terms/index.html",
+    "join/index.html",
 ]
-REQUIRED = PAGES + ["404.html", "style.css", "favicon.svg", "_headers", "_redirects"]
-ALLOWED_EXTERNAL_LINKS = {"https://www.cnpd.pt"}  # clickable only; nothing is loaded from outside
+REQUIRED = PAGES + ["404.html", "style.css", "favicon.svg", "_headers", "_redirects", ".well-known/assetlinks.json"]
+ALLOWED_EXTERNAL_LINKS = {
+    "https://www.cnpd.pt",
+    "https://play.google.com/store/apps/details?id=com.pinussoftware.centi",
+}  # clickable only; nothing is loaded from outside
 CONTACT = "pinusoftware@gmail.com"
 FORBIDDEN_TAGS = {"script", "iframe", "form", "object", "embed", "style", "base"}
 errors: list[str] = []
@@ -51,6 +56,17 @@ class Page(HTMLParser):
                 self.refs.append((tag, a[key]))
 
 
+def check_assetlinks() -> None:
+    """A broken file only shows on phones, where invite links quietly stop opening the app."""
+    try:
+        target = json.loads((PUBLIC / ".well-known/assetlinks.json").read_text())[0]["target"]
+        assert target["package_name"] == "com.pinussoftware.centi"
+        shas = target["sha256_cert_fingerprints"]
+        assert shas and all(re.fullmatch(r"([0-9A-F]{2}:){31}[0-9A-F]{2}", s) for s in shas)
+    except (OSError, ValueError, KeyError, IndexError, AssertionError):
+        err("public/.well-known/assetlinks.json is missing or wrong")
+
+
 def parse(html: str) -> Page:
     p = Page()
     p.feed(html)
@@ -86,6 +102,7 @@ def inside_public(target: Path) -> bool:
 
 
 def main() -> int:
+    check_assetlinks()
     for rel in REQUIRED:
         if not (PUBLIC / rel).is_file():
             err(f"missing public/{rel}")

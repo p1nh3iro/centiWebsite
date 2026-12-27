@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.pinussoftware.centi",
+      "sha256_cert_fingerprints": [
+        "BE:88:F5:97:29:89:9E:81:6A:F4:4A:74:48:56:E2:F5:7E:29:2E:16:E9:F8:3C:03:0E:F5:FC:32:D9:60:26:B2",
+        "29:6C:C7:F1:1F:3C:A7:7B:3F:85:91:B1:D8:A6:FE:B1:59:60:FE:39:88:C4:B3:5C:89:CE:BF:CD:FF:3C:49:E5",
+        "79:42:64:2E:71:29:86:D8:FE:F4:A1:CA:54:0B:E7:E1:86:85:82:E3:8C:6C:66:1F:90:11:9D:45:52:1A:6A:65"
+      ]
+    }
+  }
+]
