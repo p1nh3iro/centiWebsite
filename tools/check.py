@@ -17,6 +17,7 @@ PAGES = [
 REQUIRED = PAGES + ["404.html", "style.css", "favicon.svg", "_headers", "_redirects", ".well-known/assetlinks.json"]
 ALLOWED_EXTERNAL_LINKS = {
     "https://www.cnpd.pt",
+    "https://www.awin.com/privacy",
     "https://play.google.com/store/apps/details?id=com.pinussoftware.centi",
 }  # clickable only; nothing is loaded from outside
 CONTACT = "pinusoftware@gmail.com"
